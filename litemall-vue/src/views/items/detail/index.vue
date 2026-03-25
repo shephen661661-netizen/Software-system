@@ -161,9 +161,9 @@ export default {
       var s2_name;
       _.each(this.goods.specificationList, specification => {
         _.each(specification.valueList, specValue => {
-          if (specValue.id === s1) {
+          if (specValue.id == s1) {
             s1_name = specValue.value;
-          } else if (specValue.id === s2) {
+          } else if (specValue.id == s2) {
             s2_name = specValue.value;
           }
         });
@@ -182,7 +182,7 @@ export default {
       var s1_name;
       _.each(this.goods.specificationList, specification => {
         _.each(specification.valueList, specValue => {
-          if (specValue.id === s1) {
+          if (specValue.id == s1) {
             s1_name = specValue.value;
             return;
           }
